@@ -3,6 +3,7 @@
 基于 **FastAPI + psutil + scapy + WebSocket + TailwindCSS + Chart.js** 的本机监控面板。服务默认监听 `0.0.0.0:8000`，同一局域网的电脑或手机可以直接在浏览器中查看实时数据。
 
 > 完整安装、页面操作、审计权限、API、常见问题见 **[使用说明.md](使用说明.md)**。
+<img width="1911" height="984" alt="image" src="https://github.com/user-attachments/assets/6bcdfba0-16fa-4155-a423-1ac1deb8561a" />
 
 本次迭代新增：
 
